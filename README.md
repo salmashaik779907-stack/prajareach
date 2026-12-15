@@ -1,16 +1,97 @@
-# React + Vite
+# PrajaReach – Healthcare Access Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+PrajaReach is a web-based healthcare access platform designed to help users discover healthcare services and find relevant information about hospitals and doctors through a simple interface.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit PrajaReach](https://prajareach.vercel.app/)
 
-## React Compiler
+## 🎯 Project Objective
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Finding suitable healthcare services and information can be difficult. PrajaReach aims to make healthcare discovery easier by bringing useful healthcare information into one accessible platform.
 
-## Expanding the Oxlint configuration
+## ✨ Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Hospital Discovery:** Explore available hospital information.
+- **Doctor Discovery:** Find and view doctor information.
+- **Healthcare Search:** Access healthcare-related information through the application.
+- **User-Friendly Interface:** Simple web interface for easier navigation.
+- **Responsive Web Experience:** Built as a modern React application.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Development and build tooling |
+| JavaScript | Application logic |
+| Supabase | Backend service integration |
+| Lucide React | Icons |
+
+## 📁 Project Structure
+
+```text
+PrajaReach/
+├── docs/
+├── public/
+├── src/
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/salmashaik779907-stack/PrajaReach.git
+```
+
+```bash
+cd PrajaReach
+```
+
+```bash
+npm install
+```
+
+### Run the Application
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- React-based frontend development.
+- Building reusable UI components.
+- Integrating frontend applications with backend services.
+- Organizing a web application.
+- Building and deploying a web project.
+
+## 🔗 Project Links
+
+- **Live Demo:** https://prajareach.vercel.app/
+- **GitHub Repository:** https://github.com/salmashaik779907-stack/PrajaReach
+
+---
+
+Developed as a project focused on improving access to healthcare information through technology.
